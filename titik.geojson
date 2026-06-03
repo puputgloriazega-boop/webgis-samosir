@@ -1,0 +1,17 @@
+{
+"type": "FeatureCollection",
+"name": "titik",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nama_cagarbudaya": "Batak Museum Tomok", "situs": "Museum", "desa": "Tomok", "status_cagarbudaya": "Aktif", "x": 2.650814269, "y": 98.86009162000001, "link_gmaps": "https://maps.app.goo.gl/Atoa2JkKvmv1nMGk7" }, "geometry": { "type": "Point", "coordinates": [ 98.86009162, 2.650814269 ] } },
+{ "type": "Feature", "properties": { "nama_cagarbudaya": "Museum Huta Bolon Simanindo", "situs": "Museum", "desa": "Simanindo Sangkal", "status_cagarbudaya": "Aktif", "x": 2.752306995, "y": 98.74412759000001, "link_gmaps": "https://maps.app.goo.gl/Wwt1Uvn3U7uWVmvD7" }, "geometry": { "type": "Point", "coordinates": [ 98.74412759, 2.752306995 ] } },
+{ "type": "Feature", "properties": { "nama_cagarbudaya": "Museum Sipalakka", "situs": "Museum", "desa": "Ambarita", "status_cagarbudaya": "Aktif", "x": 2.676806801, "y": 98.83934269, "link_gmaps": "https://maps.app.goo.gl/QN945YSJFEF1kf8P7" }, "geometry": { "type": "Point", "coordinates": [ 98.83934269, 2.676806801 ] } },
+{ "type": "Feature", "properties": { "nama_cagarbudaya": "Batu Kursi Raja Siallagan", "situs": "Museum", "desa": "Ambarita", "status_cagarbudaya": "Aktif", "x": 2.679488319, "y": 98.83597163, "link_gmaps": "https://maps.app.goo.gl/nePpMgsjc8ma656EA" }, "geometry": { "type": "Point", "coordinates": [ 98.83597163, 2.679488319 ] } },
+{ "type": "Feature", "properties": { "nama_cagarbudaya": "Tugu Toga Sinurat", "situs": "Museum", "desa": "Parsaoran Urat", "status_cagarbudaya": "Aktif", "x": 2.472151879, "y": 98.82402848, "link_gmaps": "https://maps.app.goo.gl/8cLU8BtCjBdbdv1e6" }, "geometry": { "type": "Point", "coordinates": [ 98.82402848, 2.472151879 ] } },
+{ "type": "Feature", "properties": { "nama_cagarbudaya": "Tugu Raja Naibaho", "situs": "Museum", "desa": "Tajur", "status_cagarbudaya": "Aktif", "x": 2.608244986, "y": 98.69408584, "link_gmaps": "https://maps.app.goo.gl/na8pyzvXRpunNWnM7" }, "geometry": { "type": "Point", "coordinates": [ 98.69408584, 2.608244986 ] } },
+{ "type": "Feature", "properties": { "nama_cagarbudaya": "Tugu Simarmata", "situs": "Museum", "desa": "Dosroha", "status_cagarbudaya": "Aktif", "x": 2.733339265, "y": 98.69877702, "link_gmaps": "https://maps.app.goo.gl/hjujT7c33WeSaKDKA" }, "geometry": { "type": "Point", "coordinates": [ 98.69877702, 2.733339265 ] } },
+{ "type": "Feature", "properties": { "nama_cagarbudaya": "Museum Pusaka Batak Toba", "situs": "Museum", "desa": "Pardomuan I", "status_cagarbudaya": "Aktif", "x": 2.603227768, "y": 98.70116118, "link_gmaps": "https://maps.app.goo.gl/WsM3EedefrKRcWje6" }, "geometry": { "type": "Point", "coordinates": [ 98.70116118, 2.603227768 ] } },
+{ "type": "Feature", "properties": { "nama_cagarbudaya": "Aek Sitobu Sira", "situs": "Museum", "desa": "Pardugul", "status_cagarbudaya": "Aktif", "x": 2.638930679, "y": 98.69646151000001, "link_gmaps": "https://maps.app.goo.gl/xBj6Jj7iAnTMohKt8" }, "geometry": { "type": "Point", "coordinates": [ 98.69646151, 2.638930679 ] } },
+{ "type": "Feature", "properties": { "nama_cagarbudaya": "Tugu Sitohang", "situs": "Museum", "desa": "Parsaoran Urat", "status_cagarbudaya": "Aktif", "x": 2.490674839, "y": 98.8236898, "link_gmaps": "https://maps.app.goo.gl/MELLJxynmD2pwRFB9" }, "geometry": { "type": "Point", "coordinates": [ 98.8236898, 2.490674839 ] } }
+]
+}

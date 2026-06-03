@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8f8f8;
+  color: #333;
+}
+
+header {
+  background-color: rgb(240, 11, 11);
+  color: white;
+  padding: 1rem;
+  text-align: left;
+}
+
+#map {
+  height: 80vh;
+  width: 97%;
+  margin: 20px;
+  border: 2px solid rgb(240, 11, 11);
+  border-radius: 8px;
+}
+
+footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 0.5rem;
+  font-size: 0.9rem;
+}
+
+/* =================================================== */
+/* STYLING LAYOUT LABEL TOOLTIP YANG AMAN DAN RAPI   */
+/* =================================================== */
+
+/* Mengatur kotak teks melayang bawaan Leaflet agar kecil dan rapi */
+.leaflet-tooltip.label-cagarbudaya-aman {
+  background-color: rgba(179, 0, 0, 0.9) !important; /* Latar merah transparan */
+  color: #ffffff !important;                          /* Teks putih bersih */
+  border: 1px solid #ffffff !important;               /* Bingkai garis tepi putih tipis */
+  font-size: 9px !important;
+  font-weight: bold !important;
+  padding: 2px 5px !important;
+  border-radius: 3px !important;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3) !important;
+  white-space: nowrap !important;
+}
+
+/* Menghilangkan sisa segitiga lancip bawaan Leaflet agar bersih */
+.leaflet-tooltip-top.label-cagarbudaya-aman::before {
+  border-top-color: transparent !important;
+}
+
+/* Legenda Peta */
+.legend {
+  background: white;
+  padding: 10px;
+  line-height: 1.5;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  font-size: 12px;
+}
+/* Desain Kotak Wadah Legenda Peta */
+.legend {
+  background: white !important;
+  padding: 12px 15px !important;
+  line-height: 1.4 !important;
+  border-radius: 6px !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2) !important;
+  font-size: 12px !important;
+  color: #333 !important;
+  max-width: 200px;
+}
+/* Styling Label Teks Melayang Cagar Budaya */
+.leaflet-tooltip.label-cagarbudaya-aman {
+  background-color: rgba(255, 255, 255, 0.85) !important; /* Latar putih transparan lembut */
+  color: #c00000 !important;                          /* Teks merah gelap tegas */
+  border: 1px solid #c00000 !important;               /* Bingkai merah tipis */
+  font-size: 10px !important;
+  font-weight: bold !important;
+  padding: 1px 4px !important;
+  border-radius: 3px !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2) !important;
+  white-space: nowrap !important;
+}
+
+/* Menghilangkan sisa segitiga bawaan agar rapi */
+.leaflet-tooltip-bottom.label-cagarbudaya-aman::before {
+  border-bottom-color: transparent !important;
+}
